@@ -1,6 +1,6 @@
 # Hi, I'm Phyo Wai Aung 👋
 
-Frontend Developer focu*ed on React and JavaScript.
+Frontend Developer focused on React and JavaScript.
 
 ## Skills
 
