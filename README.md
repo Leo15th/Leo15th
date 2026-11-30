@@ -2,20 +2,33 @@
 
 Frontend Developer focused on React and JavaScript.
 
-## Skills
+I'm currently building projects to strengthen my frontend development skills and create modern, responsive web applications.
+
+## Tech Stack
 
 - HTML
 - CSS
 - JavaScript
-* React
-* Tailwind CSS
+- React
+- Tailwind CSS
 - Git & GitHub
 
-##*Certifications
+## Certifications
 
-- Responsive Web Design
-- JavaScript*Algorithms and Data Structures
+- freeCodeCamp Responsive Web Design
+- freeCodeCamp JavaScript Algorithms and Data Structures
 
-##*Current Project
+## Current Project
 
-- Lemonka Bakery * Brew Website*
+- Lemonka Bakery & Brew Website
+
+## Current Goals
+
+- Build portfolio-quality React projects
+- Improve React and Git skills
+- Learn modern frontend development practices
+- Grow as a frontend developer
+
+## Location
+
+📍 Phuket, Thailand
