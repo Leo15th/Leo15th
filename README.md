@@ -4,7 +4,13 @@ Frontend Developer focused on React and JavaScript.
 
 I'm currently building projects to strengthen my frontend development skills and create modern, responsive web applications.
 
-## Tech Stack
+## About Me 🤵‍♂️
+
+Former F&B professional transitioning into frontend development.
+
+Passionate about creating responsive web applications and continuously improving through real-world projects.
+
+## Tech Stack 💻
 
 - HTML
 - CSS
@@ -13,16 +19,16 @@ I'm currently building projects to strengthen my frontend development skills and
 - Tailwind CSS
 - Git & GitHub
 
-## Certifications
+## Certifications 📜
 
 - freeCodeCamp Responsive Web Design
 - freeCodeCamp JavaScript Algorithms and Data Structures
 
-## Current Project
+## Current Project🚀
 
 - Lemonka Bakery & Brew Website
 
-## Current Goals
+## Current Goals 🎯
 
 - Build portfolio-quality React projects
 - Improve React and Git skills
